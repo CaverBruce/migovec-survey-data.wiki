@@ -23,7 +23,7 @@ offset = 0.4 \
 text = string \
 code = 6 \
 
-Labels## 
+## Labels
 point [label | remark] -attr level [number] \
 level = 1 - 6 \
 
