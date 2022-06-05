@@ -12,7 +12,12 @@ flag = \
 text = 3 \
 code = 2 \
 
-point label -attr level [number] \
+(\numflag{1}{c3}) \
+used within markdown cave descriptions \
+?related to the scrap u:flag?
+
+
+point [label | remark] -attr level [number] \
 level = 1 - 6 \
 
 point u:connectionmarker -attr offset [number] -attr text [string] -attr code [number]
@@ -20,3 +25,5 @@ used within scraps as a more versatile and less intrusive way to show where offs
 offset = 0.4 \
 text = string \
 code = 6 \
+
+
