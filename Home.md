@@ -17,13 +17,13 @@ code = colours, preassigned to numbers 1-5 \
 used within markdown cave descriptions \
 ?related to the scrap u:flag?
 
-`point u:connectionmarker -attr offset [number] -attr text [string] -attr code [number]`
+`point u:connectionmarker -attr offset [number] -attr text [string] -attr code [number]` \
 used within scraps as a more versatile and less intrusive way to show where offset parts of maps connect \
 but they are completely manual - you need to place a connection marker in both the main map and the offset map \
 all parameters are optional \
 code = colours, preassigned 0 to 17 or RGB direct entry \
 text = string with a rectilinear leader line that serves as a label for the connection marker \
-offset = 0-2+ = horizontal offset of text label \
+offset = 0-2+ = variable horizontal offset of text label. Vertical component of offset is set by -align and its magnitude is fixed \
 align = tl, tr, l, r, bl, br of the insertion point. The distance left or right is determined by -attr offset
 
 ## Labels
