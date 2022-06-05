@@ -5,20 +5,17 @@ He's using it to document items of interest in this project's repository.
 He's also hoping it does not form part of his fork of the repository.  ie its not intended that it be committed or form any part of the https://github.com/iccaving/migovec-survey-data repository.
 
 # Interesting things
+## [layouts](https://github.com/iccaving/migovec-survey-data/tree/aaea6bb367d4f3d28750a7ae711dbb7adcbaf979/layouts)/[metapost](https://github.com/iccaving/migovec-survey-data/tree/aaea6bb367d4f3d28750a7ae711dbb7adcbaf979/layouts/metapost)/connection_marker.thl
 
 point u:flag -attr text [number] -attr code [number] \
 used within scraps \
 flag = \
-text = 3 \
-code = 2 \
+text = 3, a sequential number??\
+code = colours, preassigned to numbers 1-5 \
 
 (\numflag{1}{c3}) \
 used within markdown cave descriptions \
 ?related to the scrap u:flag?
-
-
-point [label | remark] -attr level [number] \
-level = 1 - 6 \
 
 point u:connectionmarker -attr offset [number] -attr text [string] -attr code [number]
 used within scraps as a more versatile and less intrusive way to show where offset parts of maps connect \
@@ -26,4 +23,7 @@ offset = 0.4 \
 text = string \
 code = 6 \
 
+Labels## 
+point [label | remark] -attr level [number] \
+level = 1 - 6 \
 
