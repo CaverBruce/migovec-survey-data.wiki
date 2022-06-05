@@ -19,10 +19,12 @@ used within markdown cave descriptions \
 
 point u:connectionmarker -attr offset [number] -attr text [string] -attr code [number]
 used within scraps as a more versatile and less intrusive way to show where offset parts of maps connect \
+but they are completely manual - you need to place a connection marker in both the main map and the offset map \
+all parameters are optional \
 code = colours, preassigned 0 to 17 or RGB direct entry \
-text = string that serves as a label for the connection marker \
+text = string with a rectilinear leader line that serves as a label for the connection marker \
 offset = 0-2+ = horizontal offset of text label \
-align = the usual offset of the label from the insertion point, but modified by -attr offset
+align = tl, tr, l, r, bl, br of the insertion point. The distance left or right is determined by -attr offset
 
 ## Labels
 point [label | remark] -attr level [number] \
