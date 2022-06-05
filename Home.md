@@ -24,7 +24,7 @@ all parameters are optional \
 code = colours, preassigned 0 to 17 or RGB direct entry \
 text = string with a rectilinear leader line that serves as a label for the connection marker \
 offset = 0-2+ = variable horizontal offset of text label. Vertical component of offset is set by -align and its magnitude is fixed \
-align = tl, tr, l, r, bl, br of the insertion point. The distance left or right is determined by -attr offset
+align = tl, tr, l, r, bl, br of the insertion point. Other align settings are equivalent to r. The distance left or right is determined by -attr offset
 
 ## Labels
 `point [label | remark] -attr level [number] `\
