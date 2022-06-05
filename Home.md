@@ -9,9 +9,9 @@ He's also hoping it does not form part of his fork of the repository.  ie its no
 
 `point u:flag -attr text [number] -attr code [number]` \
 used within scraps \
-flag = \
-text = 3, a sequential number??\
-code = colours, preassigned to numbers 1-5 \
+`flag` = \
+`text` = 3, a sequential number??\
+`code` = colours, preassigned to numbers 1-5 \
 
 `(\numflag{1}{c3})` \
 used within markdown cave descriptions \
@@ -21,10 +21,12 @@ used within markdown cave descriptions \
 used within scraps as a more versatile and less intrusive way to show where offset parts of maps connect \
 but they are completely manual - you need to place a connection marker in both the main map and the offset map \
 all parameters are optional \
-code = colours, preassigned 0 to 17 or RGB direct entry \
-text = string with a rectilinear leader line that serves as a label for the connection marker \
-offset = 0-2+ = variable horizontal offset of text label. Vertical component of offset is set by -align and its magnitude is fixed \
-align = tl, tr, l, r, bl, br of the insertion point. Other align settings are equivalent to r. The distance left or right is determined by -attr offset
+`code` = colours, preassigned 0 to 17 or RGB direct entry \
+`text` = string with a rectilinear leader line that serves as a label for the connection marker \
+`offset` = 0-2+ = variable horizontal offset of text label. Vertical component of offset is set by -align and its magnitude is fixed \
+`align` = tl, tr, l, r, bl, br of the insertion point. Other align settings are equivalent to r. The distance left or right is determined by -attr offset \
+`-orientation` 90 with align tl breaks the label position and separates it from the leader line \
+`layout rotate` 70 breaks the align and 
 
 ## Labels
 `point [label | remark] -attr level [number] `\
