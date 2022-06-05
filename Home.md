@@ -9,7 +9,14 @@ He's also hoping it does not form part of his fork of the repository.  ie its no
 point u:flag -attr text [number] -attr code [number] \
 used within scraps \
 flag = \
-text = \
-code = \
+text = 3 \
+code = 2 \
 
-point label -attr level \
+point label -attr level [number] \
+level = 1 - 6 \
+
+point u:connectionmarker -attr offset [number] -attr text [string] -attr code [number]
+used within scraps as a more versatile and less intrusive way to show where offset parts of maps connect \
+offset = 0.4 \
+text = string \
+code = 6 \
