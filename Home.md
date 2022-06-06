@@ -12,7 +12,7 @@ draws a small colour filled circle with optional coloured text label that is alw
 used within scraps \
 `code` = colours, preassigned to numbers 1-5, not synchronised with connectionmarker codes \
 `text` = string \
-`layout rotate 90` works OK \
+`layout rotate 70` works OK \
 -orientation 90 works OK ar rotate 0, but not with rotate 90
 
 `(\numflag{1}{c3})` \
