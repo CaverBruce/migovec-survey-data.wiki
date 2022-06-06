@@ -10,7 +10,7 @@ He's also hoping it does not form part of his fork of the repository.  ie its no
 `point u:flag -attr text [number] -attr code [number]` \
 draws a small colour filled circle with optional coloured text label that is always aligned right regardless of -align \
 used within scraps \
-`text` = 3, a sequential number??\
+`text` = string \
 `code` = colours, preassigned to numbers 1-5, not synchronised with connectionmarker codes \
 
 `(\numflag{1}{c3})` \
