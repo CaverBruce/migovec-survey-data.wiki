@@ -13,7 +13,7 @@ used within scraps \
 `code` = colours, preassigned to numbers 1-5, not synchronised with connectionmarker codes \
 `text` = string \
 `layout rotate 70` works OK \
--orientation 90 works OK ar rotate 0, but not with rotate 90
+-orientation 90 works OK at rotate 0, but not with rotate 90
 
 `(\numflag{1}{c3})` \
 used within markdown cave descriptions \
